@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TSCG Demo Website 3 - Smarter Productivity Powered by AI</title>
+  <meta name="description" content="A portfolio demo website showcasing a futuristic SaaS productivity tool with advanced AI task automation, analytics, and integrations.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="container">
+      <a href="#" class="logo" id="header-logo">
+        <span class="logo-dot"></span>
+        TSCG Demo Website 3
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#use-cases">Use Cases</a></li>
+          <li><a href="#integrations">Integrations</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-secondary">Request Demo</a>
+        <a href="#pricing" class="btn btn-primary">Start Trial</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <ul class="mobile-menu-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#use-cases">Use Cases</a></li>
+      <li><a href="#integrations">Integrations</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="mobile-menu-cta">
+      <a href="#contact" class="btn btn-secondary">Request Demo</a>
+      <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+    </div>
+  </div>
+
+  <!-- Ambient background glow elements -->
+  <div class="glow-blur glow-primary"></div>
+  <div class="glow-blur glow-secondary"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="hero-tag-glow"></span>
+          <span>Version 3.0 Live: AI Auto-pilot Enabled</span>
+        </div>
+        <h1>Smarter team productivity,<br><span class="text-gradient">powered by AI.</span></h1>
+        <p class="hero-subtitle">
+          Streamline your company's workflows, automate repetitive manual tasks, and coordinate team actions in one central workspace.
+        </p>
+        <div class="hero-ctas">
+          <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+          <a href="#features" class="btn btn-secondary">See Features</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Counter Bar -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="99.9" data-float="true" data-suffix="%">0%</h3>
+          <p>Uptime SLA</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="50" data-float="false" data-suffix="M+">0</h3>
+          <p>Tasks Automated</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="15" data-float="false" data-suffix="k+">0</h3>
+          <p>Active Teams</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Highlights -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="center-text animate-on-scroll">
+        <h2>Supercharge your operations</h2>
+        <p>Built with cutting-edge modules to make collaboration fluid, intelligent, and secure.</p>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <h3>Task Auto-Pilot</h3>
+          <p>Delegate recurring follow-ups, sprint organization, and progress reports to an AI agent that runs in the background.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <h3>Real-Time Workspaces</h3>
+          <p>Collaborate live on documents, flowcharts, and boards with low latency and instant synchronization.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+          </div>
+          <h3>Advanced Analytics</h3>
+          <p>Track team efficiency, spot operational bottlenecks, and forecast project deadlines using smart charts.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <h3>Unified Inbox</h3>
+          <p>Keep your attention sharp by aggregating emails, chat channels, and application alerts into a single smart feed.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          </div>
+          <h3>Enterprise Security</h3>
+          <p>All workspace data is end-to-end encrypted. Fully SOC2 Type II, GDPR, and HIPAA compliant infrastructure.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polygon points="2 17 12 22 22 17"></polygon><polygon points="2 12 12 17 22 12"></polygon></svg>
+          </div>
+          <h3>Smart Connections</h3>
+          <p>Integrate with Slack, GitHub, Figma, and dozens of other cloud services in a single click with pre-built actions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Dashboard Preview Section -->
+  <section id="dashboard" class="section" style="background: rgba(10, 14, 28, 0.3);">
+    <div class="container">
+      <div class="center-text animate-on-scroll">
+        <h2>Designed for modern interfaces</h2>
+        <p>A comprehensive dashboard that gives leaders and team members a birds-eye view of all operations.</p>
+      </div>
+
+      <div class="dashboard-preview animate-on-scroll">
+        <div class="dashboard-mock">
+          <!-- Mock Browser Bar -->
+          <div class="mock-browser-header">
+            <div class="mock-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="mock-address-bar">https://app.tscgdemo3.com/dashboard</div>
+          </div>
+          
+          <!-- Dashboard Layout -->
+          <div class="mock-dashboard-layout">
+            <!-- Sidebar -->
+            <div class="mock-sidebar">
+              <div class="sidebar-logo">
+                <span class="logo-dot"></span>
+                TSCG App
+              </div>
+              <ul class="sidebar-menu">
+                <li class="active"><span class="menu-icon">📊</span> Overview</li>
+                <li><span class="menu-icon">⚡</span> Automations</li>
+                <li><span class="menu-icon">📅</span> Calendar</li>
+                <li><span class="menu-icon">👥</span> Team</li>
+                <li><span class="menu-icon">⚙️</span> Settings</li>
+              </ul>
+            </div>
+            
+            <!-- Main Content -->
+            <div class="mock-main">
+              <div class="main-header">
+                <div>
+                  <h3>Overview Dashboard</h3>
+                  <p>Real-time analytics and task tracking</p>
+                </div>
+                <div class="mock-header-actions">
+                  <span class="badge badge-success">● Connected</span>
+                </div>
+              </div>
+              
+              <!-- Stats Cards -->
+              <div class="mock-stats-cards">
+                <div class="m-card">
+                  <span class="m-card-title">Daily Active Users</span>
+                  <span class="m-card-val">12,480</span>
+                  <span class="m-card-trend trend-up">↑ 12.3%</span>
+                </div>
+                <div class="m-card">
+                  <span class="m-card-title">Automations Run</span>
+                  <span class="m-card-val">158,290</span>
+                  <span class="m-card-trend trend-up">↑ 28.1%</span>
+                </div>
+                <div class="m-card">
+                  <span class="m-card-title">Server Latency</span>
+                  <span class="m-card-val">24ms</span>
+                  <span class="m-card-trend trend-down">↓ 4.2%</span>
+                </div>
+              </div>
+              
+              <!-- Charts & Logs Grid -->
+              <div class="mock-grid-two">
+                <!-- SVG Line Chart Card -->
+                <div class="m-card chart-card">
+                  <h4>Workflow Performance</h4>
+                  <div class="svg-chart-container">
+                    <svg viewBox="0 0 400 150" class="svg-chart">
+                      <!-- Grid Lines -->
+                      <line x1="0" y1="30" x2="400" y2="30" stroke="rgba(255,255,255,0.05)" />
+                      <line x1="0" y1="75" x2="400" y2="75" stroke="rgba(255,255,255,0.05)" />
+                      <line x1="0" y1="120" x2="400" y2="120" stroke="rgba(255,255,255,0.05)" />
+                      
+                      <!-- Gradient under the curve -->
+                      <defs>
+                        <linearGradient id="chart-grad" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="var(--primary)" stop-opacity="0.3"/>
+                          <stop offset="100%" stop-color="var(--primary)" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M0,150 L0,110 Q50,70 100,85 T200,40 T300,60 T400,20 L400,150 Z" fill="url(#chart-grad)" />
+                      
+                      <!-- Line path -->
+                      <path d="M0,110 Q50,70 100,85 T200,40 T300,60 T400,20" fill="none" stroke="var(--primary)" stroke-width="3" />
+                      
+                      <!-- Dots on peaks -->
+                      <circle cx="200" cy="40" r="4" fill="var(--accent-cyan)" />
+                      <circle cx="400" cy="20" r="4" fill="var(--accent-cyan)" />
+                    </svg>
+                  </div>
+                </div>
+                
+                <!-- Logs Card -->
+                <div class="m-card log-card">
+                  <h4>Recent Auto-Pilot Triggers</h4>
+                  <ul class="mock-logs">
+                    <li>
+                      <span class="log-indicator success"></span>
+                      <div class="log-details">
+                        <span class="log-title">Git Commit Auto-Link</span>
+                        <span class="log-time">2 mins ago</span>
+                      </div>
+                      <span class="log-status">Success</span>
+                    </li>
+                    <li>
+                      <span class="log-indicator success"></span>
+                      <div class="log-details">
+                        <span class="log-title">Release Notes Generated</span>
+                        <span class="log-time">15 mins ago</span>
+                      </div>
+                      <span class="log-status">Success</span>
+                    </li>
+                    <li>
+                      <span class="log-indicator running"></span>
+                      <div class="log-details">
+                        <span class="log-title">Task Verification Pipeline</span>
+                        <span class="log-time">Just now</span>
+                      </div>
+                      <span class="log-status animate-pulse">Running</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases Section (Tabs) -->
+  <section id="use-cases" class="section">
+    <div class="container">
+      <div class="center-text animate-on-scroll">
+        <h2>Engineered for every team</h2>
+        <p>See how our platform streamlines processes depending on your organizational focus.</p>
+      </div>
+
+      <!-- Tab Navigation -->
+      <ul class="use-cases-tabs-nav animate-on-scroll" role="tablist">
+        <li role="presentation"><button class="tab-btn active" role="tab" aria-selected="true" aria-controls="eng-tab" data-tab="eng-tab">Engineering</button></li>
+        <li role="presentation"><button class="tab-btn" role="tab" aria-selected="false" aria-controls="mkt-tab" data-tab="mkt-tab">Marketing</button></li>
+        <li role="presentation"><button class="tab-btn" role="tab" aria-selected="false" aria-controls="prod-tab" data-tab="prod-tab">Product Management</button></li>
+      </ul>
+
+      <!-- Tab Contents -->
+      <div class="use-cases-tabs-content animate-on-scroll">
+        <!-- Engineering Tab -->
+        <div class="use-case-content active" id="eng-tab" role="tabpanel">
+          <div class="use-case-text">
+            <h3>Automate sprint tracking & deployments</h3>
+            <p>Connect repositories directly. The AI auto-links commits to task items, generates sprint summaries, and alerts quality testers upon deployments.</p>
+            <ul class="use-case-checklist">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Auto-sync Git Commits
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Sprint Velocity Estimator
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Bug Tracker Integration
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Automated Release Notes
+              </li>
+            </ul>
+          </div>
+          <div class="use-case-visual">
+            <div class="code-window">
+              <div class="code-header">
+                <span>git-autopilot-sync.js</span>
+              </div>
+              <div class="code-body">
+                <pre><code><span class="code-keyword">const</span> autopilot = <span class="code-function">require</span>(<span class="code-string">'@tscg/autopilot'</span>);
+
+<span class="code-keyword">async</span> <span class="code-keyword">function</span> <span class="code-function">handleCommit</span>(commit) {
+  <span class="code-comment">// Auto-link commit to active ticket</span>
+  <span class="code-keyword">await</span> autopilot.<span class="code-function">linkTicket</span>({
+    commitHash: commit.hash,
+    status: <span class="code-string">'RESOLVED'</span>
+  });
+}</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marketing Tab -->
+        <div class="use-case-content" id="mkt-tab" role="tabpanel">
+          <div class="use-case-text">
+            <h3>Coordinate campaigns & design calendars</h3>
+            <p>Map out campaign deliverables, assign asset creators, and monitor publication timings. Ensure consistent branding across channels.</p>
+            <ul class="use-case-checklist">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Visual Content Calendar
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Asset Management Vault
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Social Media Insights
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Multi-Channel Analytics
+              </li>
+            </ul>
+          </div>
+          <div class="use-case-visual">
+            <div class="marketing-board">
+              <div class="board-column">
+                <div class="column-header">Q3 Launch Plan</div>
+                <div class="board-card">
+                  <span class="card-tag tag-purple">Social</span>
+                  <h5>Draft announcement posts</h5>
+                  <div class="card-progress"><span class="progress-fill" style="width: 100%"></span></div>
+                </div>
+                <div class="board-card">
+                  <span class="card-tag tag-blue">Video</span>
+                  <h5>Product teaser trailer</h5>
+                  <div class="card-progress"><span class="progress-fill" style="width: 65%"></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Tab -->
+        <div class="use-case-content" id="prod-tab" role="tabpanel">
+          <div class="use-case-text">
+            <h3>Align strategy with roadmap timelines</h3>
+            <p>Prioritize feature backlogs, track customer requests, and display milestones to key stakeholders through visual timelines.</p>
+            <ul class="use-case-checklist">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Interactive Roadmaps
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Priority Scoring System
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                User Feedback Loop
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Milestone Tracking
+              </li>
+            </ul>
+          </div>
+          <div class="use-case-visual">
+            <div class="roadmap-timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">July</div>
+                <div class="timeline-card active">
+                  <h5>AI Task Delegation v3</h5>
+                  <p>Phase 1 release candidate check</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">August</div>
+                <div class="timeline-card">
+                  <h5>Unified Notification Feeds</h5>
+                  <p>Integrate GSuite and Jira webhooks</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Integrations Section -->
+  <section id="integrations" class="section" style="background: rgba(10, 14, 28, 0.4); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="center-text animate-on-scroll">
+        <h2>Seamless system integrations</h2>
+        <p>We connect effortlessly with your existing stack. Keep working in your favorite platforms while our AI operates behind the scenes.</p>
+      </div>
+
+      <div class="integrations-grid">
+        <!-- Integration 1 -->
+        <div class="integration-item animate-on-scroll">
+          <div class="integration-logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </div>
+          <h4>Slack</h4>
+          <span>Sync Chat</span>
+        </div>
+
+        <!-- Integration 2 -->
+        <div class="integration-item animate-on-scroll">
+          <div class="integration-logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          </div>
+          <h4>GitHub</h4>
+          <span>Code Sync</span>
+        </div>
+
+        <!-- Integration 3 -->
+        <div class="integration-item animate-on-scroll">
+          <div class="integration-logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <h4>GSuite</h4>
+          <span>Email/Docs</span>
+        </div>
+
+        <!-- Integration 4 -->
+        <div class="integration-item animate-on-scroll">
+          <div class="integration-logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+          </div>
+          <h4>Jira</h4>
+          <span>Issues</span>
+        </div>
+
+        <!-- Integration 5 -->
+        <div class="integration-item animate-on-scroll">
+          <div class="integration-logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polygon points="2 17 12 22 22 17"></polygon><polygon points="2 12 12 17 22 12"></polygon></svg>
+          </div>
+          <h4>Figma</h4>
+          <span>Designs</span>
+        </div>
+
+        <!-- Integration 6 -->
+        <div class="integration-item animate-on-scroll">
+          <div class="integration-logo">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7a2 2 0 0 0-2-2h-4l-3-3H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          </div>
+          <h4>Notion</h4>
+          <span>Knowledge</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="center-text animate-on-scroll">
+        <h2>Simple, scaleable pricing</h2>
+        <p>Choose the subscription model that works for your enterprise. No hidden fees.</p>
+      </div>
+
+      <!-- Pricing Switcher -->
+      <div class="pricing-toggle-container animate-on-scroll">
+        <span class="pricing-toggle-label active">Monthly</span>
+        <label class="pricing-toggle-switch">
+          <input type="checkbox" id="pricing-checkbox" aria-label="Toggle pricing monthly or yearly">
+          <span class="slider"></span>
+        </label>
+        <span class="pricing-toggle-label">Yearly <span class="pricing-badge">Save ~30%</span></span>
+      </div>
+
+      <!-- Pricing Cards -->
+      <div class="pricing-grid">
+        <!-- Starter Plan -->
+        <div class="pricing-card animate-on-scroll">
+          <div class="pricing-header">
+            <h3>Starter</h3>
+            <p>Ideal for small teams and startups testing the waters.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" id="starter-price">0</span>
+            <span class="price-period" id="starter-period">/free</span>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Up to 5 team members
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Basic task auto-pilot (2 rules)
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Core integrations (Slack, Git)
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Standard community support
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary">Get Started</a>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="pricing-card popular animate-on-scroll">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Professional</h3>
+            <p>Tailored for growing teams requiring deep automations.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" id="pro-price">29</span>
+            <span class="price-period" id="pro-period">/mo</span>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Unlimited team members
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Advanced AI auto-pilot
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              All integrations + Custom APIs
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Priority 24/7 support email
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Advanced usage analytics
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Start 14-Day Free Trial</a>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="pricing-card animate-on-scroll">
+          <div class="pricing-header">
+            <h3>Enterprise</h3>
+            <p>For organizations requiring custom limits and strict security.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" id="enterprise-price">99</span>
+            <span class="price-period" id="enterprise-period">/mo</span>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Everything in Professional
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Dedicated single-tenant servers
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              SSO/SAML login security
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Dedicated account manager
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              99.9% Uptime Guarantee SLA
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section" style="background: rgba(10, 14, 28, 0.3);">
+    <div class="container">
+      <div class="center-text animate-on-scroll">
+        <h2>Endorsed by industry leaders</h2>
+        <p>See how different operations teams have reshaped their daily productivity schedules.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card animate-on-scroll">
+          <div class="quote-icon">“</div>
+          <p class="testimonial-text">
+            "Before using this system, our sprint coordination took up hours of admin time. Now, the AI autopilot maps out our workflows automatically."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #0052ff, #7928ca);">SJ</div>
+            <div class="author-info">
+              <h4>Sarah Jenkins</h4>
+              <p>VP of Product, CloudScale</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card animate-on-scroll">
+          <div class="quote-icon">“</div>
+          <p class="testimonial-text">
+            "The git integrations are incredibly clean. My team commits code and the dashboards update tasks without us touching a single kanban board manually."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #00f2fe, #7928ca);">DC</div>
+            <div class="author-info">
+              <h4>David Chen</h4>
+              <p>Tech Lead, DevOps Global</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card animate-on-scroll">
+          <div class="quote-icon">“</div>
+          <p class="testimonial-text">
+            "The consolidated AI updates keep our leadership team aligned. We've eliminated 40% of weekly status sync meetings completely."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #7928ca, #ff007f);">ER</div>
+            <div class="author-info">
+              <h4>Elena Rostova</h4>
+              <p>Operations Director, InnovateX</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Accordion) -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="center-text animate-on-scroll">
+        <h2>Frequently asked questions</h2>
+        <p>Find answers to common questions about onboarding, security, and pricing tiers.</p>
+      </div>
+
+      <div class="faq-list animate-on-scroll">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What is TSCG Demo Website 3?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>TSCG Demo Website 3 is a fictional high-performance SaaS productivity concept designed for tech startups. It utilizes AI task automations, real-time collaboration engines, and unified integrations to optimize operations workflows.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How does the AI task automation work?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Our background AI agent acts on pre-set triggers (like commits, system state updates, or document edits). It evaluates patterns and handles standard actions like linking references, notifying stakeholders, and generating status checklists.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can we migrate data from our current tools?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Yes. The platform includes one-click migration utilities to import tasks, documents, and user profiles directly from tools like Jira, Notion, Trello, and Asana.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Is there a free trial available?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Yes. All new accounts receive a 14-day full-access trial of our Professional tier. No credit card is required to sign up or test the core integrations.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How secure is our company's data?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Security is our core priority. All customer data is encrypted in transit and at rest using AES-256 standard protocols. We maintain regular third-party audits matching SOC2 standards.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact/Demo Signup Section -->
+  <section id="contact" class="section" style="background: rgba(10, 14, 28, 0.4); border-top: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info animate-on-scroll">
+          <h2>Ready to streamline your team's workflow?</h2>
+          <p>Book a personalized 15-minute product walkthrough or sign up for our 14-day free trial. Our integration experts are ready to help you configure your dashboard.</p>
+          
+          <div class="contact-details">
+            <!-- Phone -->
+            <div class="contact-method">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="contact-method-text">
+                <h4>Phone Support</h4>
+                <p><a href="tel:9876543212">9876543212</a></p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-method">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-method-text">
+                <h4>Sales & Enquiries</h4>
+                <p><a href="mailto:demo3@tscgportfolio.com">demo3@tscgportfolio.com</a></p>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="contact-method">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="contact-method-text">
+                <h4>Headquarters</h4>
+                <p>210 Innovation Drive, TechPark Tower, San Jose, CA 95110</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container animate-on-scroll">
+          <form id="signup-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name" class="form-label">First Name *</label>
+                <input type="text" id="first-name" class="form-control" placeholder="First Name" required>
+                <span class="error-message">This field is required.</span>
+              </div>
+              <div class="form-group">
+                <label for="last-name" class="form-label">Last Name *</label>
+                <input type="text" id="last-name" class="form-control" placeholder="Last Name" required>
+                <span class="error-message">This field is required.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Business Email *</label>
+              <input type="email" id="email" class="form-control" placeholder="name@company.com" required>
+              <span class="error-message">This field is required.</span>
+            </div>
+            <div class="form-group">
+              <label for="inquiry-type" class="form-label">Inquiry Type *</label>
+              <select id="inquiry-type" class="form-control" required style="appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill=%22white%22 height=%2224%22 viewBox=%220 0 24 24%22 width=%2224%22 xmlns=%22http://www.w3.org/2000/svg%22><path d=%22M7 10l5 5 5-5z%22/><path d=%22M0 0h24v24H0z%22 fill=%22none%22/></svg>'); background-repeat: no-repeat; background-position: right 12px center;">
+                <option value="" disabled selected>Select an option</option>
+                <option value="demo">Request Personal Demo</option>
+                <option value="trial">Start Free 14-Day Trial</option>
+                <option value="partnership">Business Partnership</option>
+                <option value="enterprise">Custom Enterprise Plan</option>
+              </select>
+              <span class="error-message">This field is required.</span>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message (Optional)</label>
+              <textarea id="message" rows="4" class="form-control" placeholder="How can we help your team succeed?"></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary form-submit-btn">Request Trial / Demo</button>
+            <div id="form-status" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-info-col">
+          <a href="#" class="logo" style="margin-bottom:1rem;">
+            <span class="logo-dot"></span>
+            TSCG Demo 3
+          </a>
+          <p>Next-generation team productivity hub powered by decentralized workflow AI. Built to streamline collaboration across modern tech teams.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Product</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#dashboard">Dashboard Preview</a></li>
+            <li><a href="#use-cases">Use Cases</a></li>
+            <li><a href="#integrations">Integrations</a></li>
+            <li><a href="#pricing">Pricing Plans</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#contact">Contact Support</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <ul class="footer-contact-details">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>9876543212</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>demo3@tscgportfolio.com</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>210 Innovation Drive, TechPark Tower, San Jose, CA 95110</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 TSCG Demo Website 3. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security Standards</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
